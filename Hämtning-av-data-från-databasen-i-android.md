@@ -1,3 +1,5 @@
+All kod blev fuckad på wiki sidan, har lagt in den i DB_Connect klassen i projektet också så ni kan copy pasta där ifrån istället för wiki.
+
 För att anropa databasen så använd denna kod i onClick:
 --------------------------------------------------------------
 String stringUrl = "http://reminent.no-ip.org/slimapi/public/json";
